@@ -13,8 +13,9 @@
 ##B. Arquitectura
 
 ###SOA: 
-REST/SOAP/SOCKET/RMI/CORBA/... 
+-    REST/SOAP/SOCKET/RMI/CORBA/... 
 ####Frontend: 
-Angular MVC, AngularMaterial. 
-####Backend: Django, DjangoRestFramework, DjangoOAuthToolKit,
+-    Angular MVC, AngularMaterial. 
+####Backend: 
+-    Django, DjangoRestFramework, DjangoOAuthToolKit,
 
