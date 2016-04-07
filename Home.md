@@ -1,7 +1,7 @@
 **************************************
 ##A.Requisitos
 ###Modulo 1:Gestión de Perfiles
-
+-    Mantenimiento de Gestión de Perfil
 ###Modulo 2:Legajo
 
 -    Configuración del legajo (Estructura dinámica, generación de curriculum vitae, versionamiento de curriculum).
