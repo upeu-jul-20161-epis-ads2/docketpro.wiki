@@ -1,8 +1,8 @@
 **************************************
-A.Requisitos
-#Modulo 1:Gestion de Perfiles
+#A.Requisitos
+Modulo 1:Gestión de Perfiles
 
-#Modulo 2:Legajo
+Modulo 2:Legajo
 
 Configuración del legajo (Estructura dinámica, generación de curriculum vitae, versionamiento de curriculum).
 Apertura de cuenta de usuario con redes sociales.
@@ -10,3 +10,4 @@ Registro de información y evidencias de github, codeplex, etc.
 Registro de información y evidencias, links a SUNEDU/Universidad (v.02).
 
 **************************************
+#B. Arquitectura
