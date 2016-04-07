@@ -1,15 +1,17 @@
 **************************************
 ##A.Requisitos
+
 ###Modulo 1:Gestión de Perfiles
+
 -    Mantenimiento de Gestión de Perfil
 
 ###Modulo 2:Legajo
 
--    Configuración del legajo (Estructura dinámica, generación de curriculum vitae, versionamiento de curriculum).
+1.    Configuración del legajo (Estructura dinámica, generación de curriculum vitae, versionamiento de curriculum).
     -    Mantenimiento de Formación Académica
     -    Mantenimiento de Experiencia Profesional
     -    Mantenimiento de Categoría Docencia
-    -    Versionamiento de Legajo
+    -    Versiones de Legajo
 -    Apertura de cuenta de usuario con redes sociales.
 -    Registro de información y evidencias de github, codeplex, etc.
 -    Registro de información y evidencias, links a SUNEDU/Universidad (v.02).
@@ -17,11 +19,11 @@
 **************************************
 ##B. Arquitectura
 
-###SOA: 
-REST/SOAP/SOCKET
-####Frontend: 
-Angular MVC, AngularMaterial. 
-####Backend: 
-Django, DjangoRestFramework, DjangoOAuthToolKit,
+###    SOA: 
+        REST/SOAP/SOCKET
+####    Frontend: 
+        Angular MVC, AngularMaterial. 
+####    Backend: 
+        Django, DjangoRestFramework, DjangoOAuthToolKit
 
-[[tag]]
+[[Docket]] [[Legajo]]
