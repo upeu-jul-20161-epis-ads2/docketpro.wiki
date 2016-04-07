@@ -1,7 +1,9 @@
 A.Requisitos
-Modulo 1:Gestion de Perfiles
-Modulo 2:Legajo
+#Modulo 1:Gestion de Perfiles
+
 **************************************
+#Modulo 2:Legajo
+
 Configuración del legajo (Estructura dinámica, generación de curriculum vitae, versionamiento de curriculum).
 Apertura de cuenta de usuario con redes sociales.
 Registro de información y evidencias de github, codeplex, etc.
