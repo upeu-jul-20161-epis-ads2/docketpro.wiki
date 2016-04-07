@@ -14,8 +14,8 @@
 
 ###SOA: 
 -    REST/SOAP/SOCKET/RMI/CORBA/... 
-####Frontend: 
+###Frontend: 
 -    Angular MVC, AngularMaterial. 
-####Backend: 
+###Backend: 
 -    Django, DjangoRestFramework, DjangoOAuthToolKit,
 
