@@ -6,6 +6,10 @@
 ###Modulo 2:Legajo
 
 -    Configuración del legajo (Estructura dinámica, generación de curriculum vitae, versionamiento de curriculum).
+    -    Mantenimiento de Formación Académica
+    -    Mantenimiento de Experiencia Profesional
+    -    Mantenimiento de Categoría Docencia
+    -    Versionamiento de Legajo
 -    Apertura de cuenta de usuario con redes sociales.
 -    Registro de información y evidencias de github, codeplex, etc.
 -    Registro de información y evidencias, links a SUNEDU/Universidad (v.02).
@@ -20,4 +24,4 @@ Angular MVC, AngularMaterial.
 ####Backend: 
 Django, DjangoRestFramework, DjangoOAuthToolKit,
 
-<!-- --- title: My page title -->
+[[tag]]
