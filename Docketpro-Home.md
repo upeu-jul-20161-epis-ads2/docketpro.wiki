@@ -28,7 +28,7 @@ B. Arquitectura
 Autores:
 ------------------
 *    Infinity Zero
-*    -------------
+*    Medina Pacompia Rudy Soler
 *    -------------
 *    -------------
 
