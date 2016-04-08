@@ -16,7 +16,9 @@ A.Requisitos
 -    Apertura de cuenta de usuario con redes sociales.
 -    Registro de información y evidencias de github, codeplex, etc.
 -    Registro de información y evidencias, links a SUNEDU/Universidad (v.02).
-*4to año modulo legajo
+
+#####`4to año modulo legajo`
+
 B. Arquitectura
 ==================================
 ######    SOA: 
@@ -24,6 +26,8 @@ B. Arquitectura
 ######    Frontend: 
         Angular MVC, AngularMaterial. 
 ######    Backend: 
+
+
         Django, DjangoRestFramework, DjangoOAuthToolKit
 
 Autores:
@@ -33,5 +37,8 @@ Autores:
 *    -------------
 *    -------------
 
+[[Cronograma1|https://docs.google.com/spreadsheets/d/1iJF0eWrF186isqTT5RGSrKBH4giUYjbslwvMYMSzTlM/edit#gid=0]]
 
 [[Docketpro]] [[Legajo]]
+
+[[ Diseño del a bases de Datos para legajo Dinamico ]]
