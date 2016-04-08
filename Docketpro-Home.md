@@ -16,11 +16,11 @@ A.Requisitos
 -    Apertura de cuenta de usuario con redes sociales.
 -    Registro de información y evidencias de github, codeplex, etc.
 -    Registro de información y evidencias, links a SUNEDU/Universidad (v.02).
-
+*4to año modulo legajo
 B. Arquitectura
 ==================================
 ######    SOA: 
-        REST/SOAP/SOCKET
+        REST/()/SOCKET(imprmir) sea con serlets
 ######    Frontend: 
         Angular MVC, AngularMaterial. 
 ######    Backend: 
