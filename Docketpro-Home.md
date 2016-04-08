@@ -12,6 +12,7 @@ A.Requisitos
     -    Mantenimiento de Experiencia Profesional
     -    Mantenimiento de Categoría Docencia
     -    Versiones de Legajo
+    -    Mantenimiento de New Item
 -    Apertura de cuenta de usuario con redes sociales.
 -    Registro de información y evidencias de github, codeplex, etc.
 -    Registro de información y evidencias, links a SUNEDU/Universidad (v.02).
