@@ -30,6 +30,16 @@ B. Arquitectura
 
         Django, DjangoRestFramework, DjangoOAuthToolKit
 
+C. Hitos
+==================================
+
+-    Recopilación de Requerimientos : `15:31`-03-2016
+-    Validación de prototipos: `17:22`-04-2016
+-    Diseño de la aplicación: `22-27`-05-2016
+-    Desarrollo de requisitos: `17:12`-26-06-2016
+-    Instalación de la aplicación: `19:24`-06-2016
+-    Demostración final y cierre del proyecto: `26:01`-06-2016
+
 Autores:
 ------------------
 *    Infinity Zero
