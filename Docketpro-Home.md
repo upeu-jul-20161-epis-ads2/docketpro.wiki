@@ -44,7 +44,7 @@ Autores:
 ------------------
 *    Infinity Zero
 *    Medina Pacompia Rudy Soler
-*    -------------
+*    Gerson Vladimir Chahuares Ari
 *    -------------
 
 [[Cronograma1|https://docs.google.com/spreadsheets/d/1iJF0eWrF186isqTT5RGSrKBH4giUYjbslwvMYMSzTlM/edit#gid=0]]
